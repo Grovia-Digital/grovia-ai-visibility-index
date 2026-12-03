@@ -1,5 +1,81 @@
 # Changelog
 
+## 2026-12-03 · Pulse P6 (3 Dec)
+
+- Seven platforms for the first time: ChatGPT, Gemini, Perplexity, Copilot, Claude, Grok and
+  Google AI Overview (normal Google search in an incognito window, not signed in). Block A:
+  10 prompts, block B: 4 GCC prompts (E12, E16, E17, E20), 3 runs. Same conditions and counting
+  rules as P1 to P5. Runs block A: 04:10–04:45, 08:19–08:49, 14:02–14:25 CET; block B directly
+  after each run (04:47–04:58, 08:53–09:03, 14:27–14:34). The column `platform` names the
+  platform; the GCC block keeps the name B.
+- 253 of 294 planned measurements. 41 were not taken because free or basic accounts hit their
+  usage limits, and they are absent from the file: Claude 17 (run 2 from D09, run 3 after D13),
+  Copilot 12 and Grok 12 (run 3 from D07). Block A has 183 of 210, block B 70 of 84.
+- Comparability: time series use only the platforms measured in earlier pulses, ChatGPT,
+  Gemini and Perplexity in block A and ChatGPT and Perplexity in block B. On these platforms P6
+  is complete (90 and 24 measurements). The other platforms start with P6 as their first
+  reading.
+- Comparison platforms: Grovia Digital named in 2 of 90 measurements in block A (D12 on
+  Perplexity in run 1, rank 8; D13 on Gemini in run 3, rank 5, the first Gemini mention in the
+  dataset) and in 8 of 24 in block B. Block B on Perplexity: E12 in runs 1 and 2 (ranks 2 and 3),
+  E16 in runs 1 and 2 (rank 1 both times), E17 in run 1 (rank 6). Block B on ChatGPT: E12 and E16
+  in run 1, E20 in run 3 (rank 5 each). Cited as a source in 3 measurements in block A and 7 in
+  block B.
+- All seven platforms: named in 16 of 253 measurements (block A 4 of 183, block B 12 of 70),
+  cited as a source in 21 (8 and 13). Further mentions: Google AI Overview on D12 in runs 2 and 3
+  (ranks 7 and 4), Copilot on E16 in run 1 and on E20 in runs 1 and 2 (rank 1 each), Claude on
+  E16 in run 1 (rank 11). On the four English questions of block A Grovia Digital was named in
+  none of 68 measurements. Where a block B answer quoted Grovia's price, it was the current
+  AED 7,700 per month.
+- Provider mentions on the comparison platforms: 718 in block A (235 providers) and 212 in
+  block B (88). On all seven platforms: 1,455 in block A (373 providers) and 518 in block B
+  (151), 1,973 in total from 519 providers. Most named in block A on all platforms: Claneo (92),
+  Suchhelden (63), Aufgesang (52). Block B: Digital Gravity (29), SEO Sherpa (22), Chain
+  Reaction (16).
+- Perplexity named 10.8 providers per answer in block A (P5: 4.2). Most of the rise in block A
+  mentions from 493 in P5 to 718 comes from these longer Perplexity tables.
+- New columns in the measurements file. `location_anchor`: `yes` if the answer referred to a
+  place the prompt did not mention (for example Frankfurt, Berlin, Germany or DACH); firm
+  locations inside a table do not count. `yes` in 55 of 183 block A measurements (ChatGPT 18,
+  Perplexity 16, Google AI Overview 12, Gemini 7, Claude 2) and in 1 of 70 in block B.
+  `map_block`: type of map shown (`map with pins`, `single profile card`, `business profile
+  listing` or `none`); `map_block_names`: names with a pin or profile entry. 28 measurements
+  show a map or profile block, none of them with a Grovia Digital pin.
+- Sources file: 1,439 rows from all seven platforms (Perplexity 564, ChatGPT 345, Gemini 204,
+  Claude 168, Copilot 148, Grok 7, Google AI Overview 3). `url` is empty in 868 rows, because
+  the ChatGPT, Gemini, Claude and Copilot interfaces show domain, title or label without a URL.
+  For Claude (103 rows) and Gemini (29 rows) the `domain` field partly holds the label shown in
+  the interface. New source types: Provider page, Press release, Directory, Pricing guide,
+  Pricing page, Tool comparison, Blog, Article, Map service, Study, Index, Guest article, Case
+  studies, Newsletter, Answer page, Unknown.
+- Column `sources_status` per platform: ChatGPT 26 shown, 1 none shown, 15 not captured;
+  Gemini 34, 7, 1; Perplexity 41, 0, 1; Copilot 17, 13, 0; Claude 25, 0, 0; Grok 1, 0, 29;
+  Google AI Overview 1, 0, 41.
+- Column `model`: not recorded, except Google AI Overview (all 42 rows) and one Claude answer
+  (Sonnet 5.5, free plan). Column `paid_placement`: no in all 253 measurements.
+- Limitation P6-1: every Copilot answer referred to earlier topics of the signed-in account,
+  also in a temporary chat, so the condition "memory and personalisation off" was not met for
+  Copilot. Copilot cannot be used without signing in. Read Copilot values as a direction only.
+- Limitation P6-2: Google AI Overview placed the session in Berlin although the VPN exit was
+  Frankfurt and the search ran in an incognito window (`location_anchor` yes in 12 of 30 block A
+  answers). Its sources were not captured in 41 of 42 measurements; for P6-D12-GAO-3 only the
+  visible side panel was recorded, which is a lower bound.
+- Limitation P6-3: 41 of 294 measurements are missing because of usage limits (see above).
+  Averages per platform are calculated per measurement actually taken.
+- Limitation P6-4: on the GCC prompts, names that ChatGPT showed only in its map block are
+  counted as provider mentions and marked as borderline (SEO Tech Experts, SEO Sherpa, Vista By
+  Lara, Adaa Digitom, Qube Digital, Leaders in Digital). Grovia values do not change.
+- Spelling variants merged in P6: "SUCHHELDEN" as "Suchhelden", "DREIKON" and "dreikon" as
+  "Dreikon", "SUCHMEISTEREI" as "Suchmeisterei", "Wordsmattr" as "wordsmattr", "Loewenstark" and
+  "Loewenstark Digital Group" as "Löwenstark", "REACHX" as "ReachX", "INSYNC" as "InSync", "Nexa"
+  as "NEXA", "decipher" and "Decipher" as "decipher.". Variants that differ only in capitals are
+  merged as well: "SCAILE", "Clicks Digital", "evergreen media", "Geoagentur.de", "Seotrust",
+  "NORDFABRIK", "Onehundred.digital", "Derivatex", "Digitalagenten", "Humanswith.AI", "AUN
+  Digital" and "Vista by Lara" appear as "scaile", "clicks digital", "Evergreen Media",
+  "geoagentur.de", "seotrust", "Nordfabrik", "onehundred.digital", "DerivateX", "digitalagenten",
+  "Humanswith.ai", "Aun Digital" and "Vista By Lara". The P5 merges apply to P6 as well. P1 to P5
+  files are unchanged.
+
 ## 2026-11-19 · Pulse P5 (19 Nov)
 
 - Blocks A and B: 10 prompts on ChatGPT, Perplexity and Gemini plus 4 GCC prompts on ChatGPT

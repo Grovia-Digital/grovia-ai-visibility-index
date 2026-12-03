@@ -6,7 +6,8 @@
 Open dataset by [Grovia Digital](https://www.grovia-digital.com/en/) (Dubai). We ask
 ChatGPT, Perplexity and Gemini the questions buyers ask when they look for an agency
 for AI search visibility (generative engine optimization, GEO), in German and English,
-and record which providers the assistants name and which sources they cite.
+and record which providers the assistants name and which sources they cite. From Pulse P6
+(3 Dec 2026) Copilot, Claude, Grok and Google AI Overview are measured as well.
 
 The same method runs every two weeks. Each measurement is published here.
 
@@ -20,6 +21,7 @@ The same method runs every two weeks. Each measurement is published here.
 | Pulse P3 | 22 Oct 2026 | 10 prompts (block A) + 4 GCC prompts (block B, ChatGPT and Perplexity), 3 runs | 114 |
 | Pulse P4 | 5 Nov 2026 | 10 prompts (block A), 3 runs | 90 |
 | Pulse P5 | 19 Nov 2026 | 10 prompts (block A) + 4 GCC prompts (block B, ChatGPT and Perplexity), 3 runs | 114 |
+| Pulse P6 | 3 Dec 2026 | 10 prompts (block A) + 4 GCC prompts (block B), 3 runs, 7 platforms; 41 of 294 planned measurements missing because of usage limits | 253 |
 
 Baseline in numbers: 596 firms and 97 software tools named, 3,335 source rows from
 1,044 domains. The most-named provider reached 2.2 % of all mentions.
@@ -34,7 +36,12 @@ a Grovia page in 5 answers, all on Perplexity. In Pulse P5 (19 Nov 2026), Grovia
 named in 12 of 114 measurements: 4 of 90 in block A and 8 of 24 on the GCC prompts (block B).
 Perplexity accounts for 11 of the 12 mentions, ChatGPT for 1. Two questions were named in 3 of
 3 runs, both on Perplexity (E14 and E20). A Grovia page or profile was listed as a source in 27
-measurements. Gemini has not named it in any measurement so far.
+measurements. In Pulse P6 (3 Dec 2026) we measured seven AI platforms for the first time.
+Grovia Digital was named in 16 of 253 answers and a Grovia page was cited as a source in 21. On
+the platforms measured since September (ChatGPT, Gemini and Perplexity in block A, ChatGPT and
+Perplexity in block B) it was named in 10 of 114 answers. Where a GCC answer quoted Grovia's
+price, it was the current AED 7,700 per month. On the four English questions of block A it was
+named in none of 68 answers. Gemini named it for the first time in P6 (D13, run 3).
 
 ## Files
 
@@ -54,8 +61,8 @@ All files are UTF-8, semicolon-separated.
 
 | File | Content |
 |---|---|
-| `..._P1_measurements.csv` to `..._P5_measurements.csv` | same columns as the baseline plus `pulse`, `block`, `grovia_rank`, `map`, `paid_placement`; from P5 also `sources_status` |
-| `..._P1_sources.csv` to `..._P5_sources.csv` | cited sources per measurement (P2 to P4: Perplexity only; P5: ChatGPT, Gemini and Perplexity) |
+| `..._P1_measurements.csv` to `..._P6_measurements.csv` | same columns as the baseline plus `pulse`, `block`, `grovia_rank`, `map`, `paid_placement`; from P5 also `sources_status`; from P6 also `location_anchor`, `map_block`, `map_block_names` |
+| `..._P1_sources.csv` to `..._P6_sources.csv` | cited sources per measurement (P2 to P4: Perplexity only; P5: ChatGPT, Gemini and Perplexity; P6: all seven platforms) |
 
 ## Method
 
@@ -68,6 +75,9 @@ All files are UTF-8, semicolon-separated.
   removed)". Software tools are counted separately from agencies.
 - Pulses (3 runs) are compared only with runs 1–3 of the baseline, never with the
   five-run figures.
+- From P6 the file holds seven platforms. Time series use only the platforms measured since
+  the baseline: ChatGPT, Gemini and Perplexity in block A, ChatGPT and Perplexity in block B.
+  Copilot, Claude, Grok and Google AI Overview start with P6 as their first reading.
 - Gemini shows sources as display names without URL, so domain frequencies should be
   read per platform.
 - Mention frequency is not a statement about quality.
@@ -110,6 +120,29 @@ source chips show domain and title without a URL, so the `url` field is empty in
 P5 source rows. For Gemini only the chips were recorded. Baseline and P5 differ in how ChatGPT
 sources were captured (P5 includes the source panel), so the two ChatGPT rows are not directly
 comparable.
+
+Pulse P6 (253 answers, seven platforms):
+
+| Platform | Language | Answers | Shown | None shown | Not captured | Source rows | Most frequent source types |
+|---|---|---|---|---|---|---|---|
+| ChatGPT | DE | 18 | 11 | 1 | 6 | 161 | Comparison list 69 %, company website 12 % |
+| ChatGPT | EN | 24 | 15 | 0 | 9 | 184 | Comparison list 60 %, company website 16 % |
+| Gemini | DE | 18 | 14 | 4 | 0 | 85 | Company website 73 %, comparison list 12 % |
+| Gemini | EN | 24 | 20 | 3 | 1 | 119 | Company website 46 %, provider page 18 % |
+| Perplexity | DE | 18 | 17 | 0 | 1 | 233 | Company website 45 %, comparison list 22 % |
+| Perplexity | EN | 24 | 24 | 0 | 0 | 331 | Comparison list 27 %, company website 24 % |
+| Copilot | DE | 14 | 7 | 7 | 0 | 64 | Comparison list 50 %, company website 33 % |
+| Copilot | EN | 16 | 10 | 6 | 0 | 84 | Comparison list 45 %, agency directory 17 % |
+| Claude | DE | 15 | 15 | 0 | 0 | 119 | Comparison list 34 %, company website 23 % |
+| Claude | EN | 10 | 10 | 0 | 0 | 49 | Comparison list 39 %, provider page 18 % |
+| Grok | DE | 14 | 1 | 0 | 13 | 7 | Company website (6 of 7 rows) |
+| Grok | EN | 16 | 0 | 0 | 16 | 0 | |
+| Google AI Overview | DE | 18 | 1 | 0 | 17 | 3 | Company website (3 of 3 rows) |
+| Google AI Overview | EN | 24 | 0 | 0 | 24 | 0 | |
+
+Grok showed no readable source list in 29 of 30 answers. Google AI Overview delivers its sources
+as redirect links, which were not captured in 41 of 42 answers. In P6 the GCC prompts (block B,
+all English) are included in the EN rows.
 
 All limitations are listed in `..._limitations.csv`. Changes between versions are in
 `CHANGELOG.md`.
