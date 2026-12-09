@@ -1,5 +1,37 @@
 # Changelog
 
+## 2026-12-09 · Full measurement VM-3 (8–9 Dec)
+
+- First full repeat of the baseline: the same 35 prompts with identical wording, 5 runs, on
+  ChatGPT, Gemini, Perplexity and Copilot, 700 measurements. VPN exit Frankfurt, memory and
+  personalisation off, new chat per measurement, web search on. Runs (CET): run 1 8 Dec
+  05:11–08:02, run 2 08:52–13:57, run 3 14:17–17:33, run 4 9 Dec 03:37–06:28, run 5 09:21–13:10.
+  New folder `data/vm3-2026-12-08/` with measurements, sources, prompts, providers and
+  limitations. Measurement IDs start with `VM3-`.
+- Answers were captured with an automated tool from the chat interfaces and rated against the
+  baseline counting rules (limitation SYS-1). Copilot is Microsoft 365 Copilot Chat with a work
+  account and temporary chat (SYS-2). 15 limitations are declared in the limitations file.
+- Grovia Digital named in 34 of 700 measurements and cited as a source in 62. On the three
+  baseline platforms: 24 of 525 (baseline 0 of 525), all on Perplexity. Perplexity 24 of 175,
+  Copilot 10 of 175, ChatGPT 0 of 175, Gemini 0 of 175. ChatGPT cited a Grovia page in 16
+  answers without naming Grovia Digital. Rank 1 in 12 measurements (11 Perplexity, 1 Copilot).
+  Perplexity named it on E06 in 5 of 5 runs and on D13 in 4 of 5; Copilot on E20 in 5 of 5.
+  27 of the 34 mentions are on English prompts.
+- Counting decisions: an answer that names Grovia Digital in the text as the publisher of its own
+  comparison list counts as a mention (VM3-8, 3 measurements). Seven answers that show a Grovia
+  page only as a source or link label count in `grovia_cited`, not in `grovia_named` (VM3-9).
+- Providers: 787 named, 4,205 mentions, 9.96 per answer on Perplexity and 4.4 to 4.9 on the other
+  platforms. Most named: Claneo (185 measurements), Aufgesang (130), iPullRank (124), Peak Ace
+  (116), First Page Sage (106). On the three baseline platforms: 3,442 mentions from 757
+  providers. 44 spelling variants merged, one individual person replaced.
+- Sources: 6,541 rows from 1,591 domains, all with URL. The column `source_location` records
+  where a source was shown (link in answer text, source panel, inline citation); unlike the
+  baseline, VM-3 sources are not classified by type. Gemini showed no source in 117 of 175
+  answers because it decides itself whether to search the web (VM3-3).
+- New columns compared with the baseline: `measurement`, `time_cet`, `grovia_rank`,
+  `sources_count`, `sources_status`, `map`, `location_anchor` (`yes` in 162 of 700), `paid_placement`
+  (no paid placement recorded). Place names from `location_anchor` are not published.
+
 ## 2026-12-03 · Pulse P6 (3 Dec)
 
 - Seven platforms for the first time: ChatGPT, Gemini, Perplexity, Copilot, Claude, Grok and

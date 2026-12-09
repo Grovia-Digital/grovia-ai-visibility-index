@@ -9,7 +9,9 @@ for AI search visibility (generative engine optimization, GEO), in German and En
 and record which providers the assistants name and which sources they cite. From Pulse P6
 (3 Dec 2026) Copilot, Claude, Grok and Google AI Overview are measured as well.
 
-The same method runs every two weeks. Each measurement is published here.
+The same method runs every two weeks. Each measurement is published here. Full measurements
+repeat the complete baseline (35 prompts, 5 runs); the first, VM-3, ran on 8 and 9 Dec 2026
+with ChatGPT, Gemini, Perplexity and Copilot.
 
 ## What is in the data
 
@@ -22,9 +24,13 @@ The same method runs every two weeks. Each measurement is published here.
 | Pulse P4 | 5 Nov 2026 | 10 prompts (block A), 3 runs | 90 |
 | Pulse P5 | 19 Nov 2026 | 10 prompts (block A) + 4 GCC prompts (block B, ChatGPT and Perplexity), 3 runs | 114 |
 | Pulse P6 | 3 Dec 2026 | 10 prompts (block A) + 4 GCC prompts (block B), 3 runs, 7 platforms; 41 of 294 planned measurements missing because of usage limits | 253 |
+| Full measurement VM-3 | 8–9 Dec 2026 | 35 prompts (same as the baseline), 4 platforms (ChatGPT, Gemini, Perplexity, Copilot), 5 runs | 700 |
 
 Baseline in numbers: 596 firms and 97 software tools named, 3,335 source rows from
 1,044 domains. The most-named provider reached 2.2 % of all mentions.
+
+VM-3 in numbers: 787 providers named (4,205 mentions), 6,541 source rows from 1,591 domains.
+The most-named provider, Claneo, reached 4.4 % of all mentions.
 
 Grovia Digital measures itself with the same method: 0 mentions in the 525 baseline
 answers. In Pulse P2 (8 Oct 2026), Perplexity named Grovia Digital on one buyer question
@@ -42,6 +48,13 @@ the platforms measured since September (ChatGPT, Gemini and Perplexity in block 
 Perplexity in block B) it was named in 10 of 114 answers. Where a GCC answer quoted Grovia's
 price, it was the current AED 7,700 per month. On the four English questions of block A it was
 named in none of 68 answers. Gemini named it for the first time in P6 (D13, run 3).
+
+In the full measurement VM-3 (8–9 Dec 2026, same 35 prompts and 5 runs as the baseline) Grovia
+Digital was named in 34 of 700 answers and a Grovia page was cited as a source in 62. On the
+three platforms of the baseline it was named in 24 of 525 answers (baseline: 0 of 525), all on
+Perplexity; ChatGPT and Gemini named it in none of 175 answers each. Copilot, measured for the
+first time in full, named it in 10 of 175. Perplexity named it on E06 in 5 of 5 runs and
+Copilot on E20 in 5 of 5. 27 of the 34 mentions are on English questions.
 
 ## Files
 
@@ -64,6 +77,16 @@ All files are UTF-8, semicolon-separated.
 | `..._P1_measurements.csv` to `..._P6_measurements.csv` | same columns as the baseline plus `pulse`, `block`, `grovia_rank`, `map`, `paid_placement`; from P5 also `sources_status`; from P6 also `location_anchor`, `map_block`, `map_block_names` |
 | `..._P1_sources.csv` to `..._P6_sources.csv` | cited sources per measurement (P2 to P4: Perplexity only; P5: ChatGPT, Gemini and Perplexity; P6: all seven platforms) |
 
+`data/vm3-2026-12-08/` (full measurement VM-3)
+
+| File | Content |
+|---|---|
+| `..._prompts.csv` | the 35 baseline prompts, identical wording |
+| `..._measurements.csv` | one row per answer (IDs `VM3-…`): date, time (CET, column `time_cet`), platform, model, run, providers and tools named, `grovia_named`, `grovia_cited`, `grovia_rank`, `sources_count`, `sources_status`, `map`, `location_anchor`, `paid_placement` |
+| `..._sources.csv` | one row per cited source with URL; `source_location` says where the source was shown (link in answer text, source panel, inline citation), not what kind of site it is |
+| `..._providers.csv` | providers and, separately, software tools or other actors, with the number of measurements naming them |
+| `..._limitations.csv` | every declared limitation of VM-3 |
+
 ## Method
 
 - Frozen prompt set, exact wording, new empty chat per measurement, web search on,
@@ -78,6 +101,9 @@ All files are UTF-8, semicolon-separated.
 - From P6 the file holds seven platforms. Time series use only the platforms measured since
   the baseline: ChatGPT, Gemini and Perplexity in block A, ChatGPT and Perplexity in block B.
   Copilot, Claude, Grok and Google AI Overview start with P6 as their first reading.
+- Full measurements (VM-3) are compared with all five runs of the baseline, on the same three
+  platforms. Copilot has no baseline value. VM-3 answers were captured with an automated tool from
+  the chat interfaces and rated against the same counting rules (limitation SYS-1).
 - Gemini shows sources as display names without URL, so domain frequencies should be
   read per platform.
 - Mention frequency is not a statement about quality.
@@ -143,6 +169,23 @@ Pulse P6 (253 answers, seven platforms):
 Grok showed no readable source list in 29 of 30 answers. Google AI Overview delivers its sources
 as redirect links, which were not captured in 41 of 42 answers. In P6 the GCC prompts (block B,
 all English) are included in the EN rows.
+
+Full measurement VM-3 (700 answers, four platforms). Sources carry a URL in every row. The last
+column shows where sources were displayed, not their type.
+
+| Platform | Language | Answers | Shown | None shown | Source rows | Where shown |
+|---|---|---|---|---|---|---|
+| ChatGPT | DE | 75 | 68 | 7 | 846 | source panel 74 %, link in answer text 26 % |
+| ChatGPT | EN | 100 | 98 | 2 | 1,508 | source panel 76 %, link in answer text 24 % |
+| Gemini | DE | 75 | 32 | 43 | 189 | source panel 100 % |
+| Gemini | EN | 100 | 26 | 74 | 99 | source panel 100 % |
+| Perplexity | DE | 75 | 75 | 0 | 1,011 | link in answer text 57 %, source panel 38 % |
+| Perplexity | EN | 100 | 100 | 0 | 1,218 | link in answer text 58 %, source panel 36 % |
+| Copilot | DE | 75 | 42 | 33 | 479 | source panel (more) 54 %, inline citation 37 % |
+| Copilot | EN | 100 | 91 | 9 | 1,191 | source panel (more) 57 %, inline citation 29 % |
+
+Gemini decides itself whether to search the web, and in 117 of 175 answers it showed no source
+(limitation VM3-3).
 
 All limitations are listed in `..._limitations.csv`. Changes between versions are in
 `CHANGELOG.md`.

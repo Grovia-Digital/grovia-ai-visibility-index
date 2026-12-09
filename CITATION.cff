@@ -5,7 +5,8 @@ title: "AI Visibility Index: which agencies do ChatGPT, Perplexity and Gemini re
 abstract: >-
   Open measurement of how ChatGPT, Perplexity and Gemini answer buying questions
   about agencies for AI search visibility (GEO) in German and English. Baseline of
-  525 measurements (September 2026) and bi-weekly pulse measurements, with named
+  525 measurements (September 2026), bi-weekly pulse measurements and the full
+  measurement VM-3 (700 measurements, December 2026, with Copilot), with named
   providers and cited sources.
 authors:
   - name: "Grovia Digital (Grovia Management Consultancy L.L.C)"
@@ -38,7 +39,7 @@ identifiers:
 repository-code: "https://github.com/Grovia-Digital/grovia-ai-visibility-index"
 url: "https://www.grovia-digital.com/en/geo-visibility-index/"
 date-released: "2026-09-10"
-version: "2026-12-03"
+version: "2026-12-09"
 keywords:
   - generative engine optimization
   - GEO
@@ -46,5 +47,6 @@ keywords:
   - ChatGPT
   - Perplexity
   - Gemini
+  - Copilot
   - LLM brand mentions
   - dataset
