@@ -36,6 +36,9 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.24786651"
     description: "Version 2026-12-03"
+  - type: doi
+    value: "10.5281/zenodo.25012725"
+    description: "Version 2026-12-09"
 repository-code: "https://github.com/Grovia-Digital/grovia-ai-visibility-index"
 url: "https://www.grovia-digital.com/en/geo-visibility-index/"
 date-released: "2026-09-10"
