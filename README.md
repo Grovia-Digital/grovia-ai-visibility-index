@@ -164,6 +164,21 @@ version 2026-12-03: https://doi.org/10.5281/zenodo.24786651).
 A machine-readable citation is in `CITATION.cff` (GitHub shows it as "Cite this
 repository").
 
+## About the publisher
+
+Grovia Digital is the brand of Grovia Management Consultancy L.L.C, an agency for AI search visibility
+(GEO), ChatGPT Ads, performance marketing and AI consulting, founded in 2022 by Kristina and Alexander Knodel.
+
+- Address: Office 302, Westburry Tower 1, Marasi Drive, Business Bay, Dubai, United Arab Emirates
+- Trade licence: Dubai, no. 1017492, licensed since 3 January 2022
+- Google Business Profile with customer reviews: https://maps.google.com/?cid=77673235181937734
+- ProvenExpert: https://www.provenexpert.com/grovia-digital/
+- LinkedIn: https://www.linkedin.com/company/grovia-digital
+- Wikidata: https://www.wikidata.org/wiki/Q141733237
+
+Grovia Digital (grovia-digital.com) is a different company from grovia.net / grovia.ae (a digital agency in
+Dubai), groviaos.com and GroVia (cloth nappies).
+
 ## Links
 
 - Live index with the measurement diary: https://www.grovia-digital.com/en/geo-visibility-index/

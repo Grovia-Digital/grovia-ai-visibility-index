@@ -1,7 +1,7 @@
 {
   "upload_type": "dataset",
   "title": "AI Visibility Index: which agencies do ChatGPT, Perplexity and Gemini recommend?",
-  "description": "Open measurement of how ChatGPT, Perplexity and Gemini answer buying questions about agencies for AI search visibility (GEO) in German and English. Baseline of 525 measurements (September 2026) and bi-weekly pulse measurements, with named providers and cited sources. Live index with measurement diary: https://www.grovia-digital.com/en/geo-visibility-index/",
+  "description": "Open measurement of how ChatGPT, Perplexity and Gemini answer buying questions about agencies for AI search visibility (GEO) in German and English. Baseline of 525 measurements (September 2026) and bi-weekly pulse measurements, with named providers and cited sources. Live index with measurement diary: https://www.grovia-digital.com/en/geo-visibility-index/ Published by Grovia Management Consultancy L.L.C (Grovia Digital), Business Bay, Dubai, trade licence no. 1017492. Google Business Profile with customer reviews: https://maps.google.com/?cid=77673235181937734",
   "creators": [
     {"name": "Grovia Digital (Grovia Management Consultancy L.L.C)"},
     {"name": "Knodel, Alexander", "affiliation": "Grovia Management Consultancy L.L.C"},
