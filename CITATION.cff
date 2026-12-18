@@ -7,7 +7,8 @@ abstract: >-
   about agencies for AI search visibility (GEO) in German and English. Baseline of
   525 measurements (September 2026), bi-weekly pulse measurements and the full
   measurement VM-3 (700 measurements, December 2026, with Copilot), with named
-  providers and cited sources.
+  providers and cited sources. Pulses from P6 also cover Copilot, Claude, Grok and
+  Google AI Overview.
 authors:
   - name: "Grovia Digital (Grovia Management Consultancy L.L.C)"
     website: "https://www.grovia-digital.com/"
@@ -42,7 +43,7 @@ identifiers:
 repository-code: "https://github.com/Grovia-Digital/grovia-ai-visibility-index"
 url: "https://www.grovia-digital.com/en/geo-visibility-index/"
 date-released: "2026-09-10"
-version: "2026-12-09"
+version: "2026-12-18"
 keywords:
   - generative engine optimization
   - GEO

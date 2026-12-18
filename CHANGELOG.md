@@ -1,5 +1,31 @@
 # Changelog
 
+## 2026-12-18 · Pulse P7 (17 Dec)
+
+- Pulse P7: 10 prompts in block A and 4 GCC prompts in block B, 3 runs, on ChatGPT, Gemini,
+  Perplexity, Copilot, Claude, Grok and Google AI Overview. All 294 measurements are present.
+  New files in `data/pulses/`: measurements, sources and, for the first time for a pulse,
+  limitations. Measurement IDs start with `P7-`.
+- First pulse captured with the automated tool used for VM-3 (limitation SYS-1). Copilot is
+  Microsoft 365 Copilot Chat with a work account and temporary chat (SYS-2). 16 limitations are
+  declared in the limitations file.
+- Grok reached its free limit on 17 Dec from 12:09 CET. 18 Grok answers (4 from run 2, all 14 of
+  run 3) were collected on 18 Dec 2026, 13 of them with a paid account in the same mode 'Fast'
+  (P7-9). These rows carry the date 18.12.2026.
+- Grovia Digital named in 47 of 294 measurements and cited as a source in 73. Perplexity 24 of 42,
+  Copilot 9 of 42, Google AI Overview 8 of 42, Claude 5 of 42, Grok 1 of 42, ChatGPT 0 of 42,
+  Gemini 0 of 42. On the platforms measured since September: 24 of 114 (P6: 10 of 114). Rank 1 in
+  7 measurements (Perplexity 3, Copilot 2, Claude 2). 37 of the 47 mentions are on English prompts.
+- Counting decision: an answer that names Grovia Digital in the running text as a point of
+  contact outside the agency list counts as a mention (P7-8, P7-D12-GAO-1).
+- Providers: 459 named, 2,443 mentions. Most named: Claneo (131 measurements), Aufgesang (80),
+  Suchhelden (70), Peak Ace (61), Evergreen Media (52). 26 spelling variants of providers and 9 of
+  tools merged.
+- Sources: 4,276 rows from 1,131 domains. Like VM-3, sources carry `source_location` instead of a
+  type. Google AI Overview sources (437 rows) have title and domain without URL (P7-3).
+- Schema: P7 measurements keep the pulse columns of P6 without `map_block` and `map_block_names`
+  and add `sources_count`. Place names from `location_anchor` (yes in 90 of 294) are not published.
+
 ## 2026-12-09 · Full measurement VM-3 (8–9 Dec)
 
 - First full repeat of the baseline: the same 35 prompts with identical wording, 5 runs, on
