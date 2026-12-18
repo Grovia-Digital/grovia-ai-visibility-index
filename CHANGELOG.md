@@ -1,6 +1,6 @@
 # Changelog
 
-## 2026-12-18 · Pulse P7 (17 Dec)
+## 2026-12-17 · Pulse P7 (17 Dec)
 
 - Pulse P7: 10 prompts in block A and 4 GCC prompts in block B, 3 runs, on ChatGPT, Gemini,
   Perplexity, Copilot, Claude, Grok and Google AI Overview. All 294 measurements are present.

@@ -238,7 +238,8 @@ version 2026-10-22: https://doi.org/10.5281/zenodo.23567898,
 version 2026-11-05: https://doi.org/10.5281/zenodo.24031116,
 version 2026-11-19: https://doi.org/10.5281/zenodo.24369418,
 version 2026-12-03: https://doi.org/10.5281/zenodo.24786651,
-version 2026-12-09: https://doi.org/10.5281/zenodo.25012725).
+version 2026-12-09: https://doi.org/10.5281/zenodo.25012725,
+version 2026-12-17: https://doi.org/10.5281/zenodo.25384352).
 A machine-readable citation is in `CITATION.cff` (GitHub shows it as "Cite this
 repository").
 
