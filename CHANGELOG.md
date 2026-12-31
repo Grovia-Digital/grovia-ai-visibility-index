@@ -1,5 +1,31 @@
 # Changelog
 
+## 2026-12-31 · Pulse P8 (31 Dec)
+
+- Pulse P8: 10 prompts in block A and 4 GCC prompts in block B, 3 runs, on ChatGPT, Gemini,
+  Perplexity, Copilot, Claude, Grok and Google AI Overview. All 294 measurements are present, all
+  dated 31 Dec 2026, 00:15 to 09:03 CET. New files in `data/pulses/`: measurements, sources and
+  limitations. Measurement IDs start with `P8-`. Same columns as P7.
+- Captured with the same automated tool as VM-3 and P7 (SYS-1). 19 limitations are declared in the
+  limitations file. Differences from P7: all 42 Grok answers come from a paid account (P8-2), and the
+  runs took place at night (P8-13). 9 measurements are less than 3 hours after the previous run of
+  the same question (P8-6).
+- Grovia Digital named in 44 of 294 measurements and cited as a source in 61 (P7: 47 and 73).
+  Perplexity 15 of 42, Copilot 11 of 42, ChatGPT 6 of 42, Claude 6 of 42, Google AI Overview 5 of 42,
+  Grok 1 of 42, Gemini 0 of 42. On the platforms measured since September: 21 of 114 (P7: 24 of
+  114). Rank 1 in 17 measurements (ChatGPT 6, Copilot 5, Google AI Overview 4, Perplexity 2). 36 of
+  the 44 mentions are on English prompts, 29 of them on the GCC prompts.
+- ChatGPT listed Grovia Digital first in all 3 runs of E12 and of E16. Its best rank before was 2
+  (P3), and it had named it in none of its answers in VM-3 and P7.
+- `grovia_cited` counts pages on grovia-digital.com only. Claude showed a Clutch profile of Grovia
+  Digital as a source in 7 answers; these do not count.
+- Providers: 478 named, 2,340 mentions. Most named: Claneo (98 measurements), Aufgesang (68),
+  Suchhelden (65), Omniscient Digital (46), Peak Ace and iPullRank (45 each). 25 spelling variants of
+  providers and 9 of tools merged.
+- Sources: 4,779 rows from 1,199 domains, 2,478 of them from Grok. 390 Google AI Overview rows have
+  title and domain without URL (P8-3).
+- Place names from `location_anchor` (yes in 71 of 294) are not published.
+
 ## 2026-12-17 · Pulse P7 (17 Dec)
 
 - Pulse P7: 10 prompts in block A and 4 GCC prompts in block B, 3 runs, on ChatGPT, Gemini,

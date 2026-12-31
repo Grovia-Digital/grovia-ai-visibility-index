@@ -27,6 +27,7 @@ captured with an automated tool from the chat interfaces.
 | Pulse P6 | 3 Dec 2026 | 10 prompts (block A) + 4 GCC prompts (block B), 3 runs, 7 platforms; 41 of 294 planned measurements missing because of usage limits | 253 |
 | Full measurement VM-3 | 8–9 Dec 2026 | 35 prompts (same as the baseline), 4 platforms (ChatGPT, Gemini, Perplexity, Copilot), 5 runs | 700 |
 | Pulse P7 | 17 Dec 2026 (18 Grok answers 18 Dec) | 10 prompts (block A) + 4 GCC prompts (block B), 3 runs, 7 platforms, complete | 294 |
+| Pulse P8 | 31 Dec 2026 | 10 prompts (block A) + 4 GCC prompts (block B), 3 runs, 7 platforms, complete | 294 |
 
 Baseline in numbers: 596 firms and 97 software tools named, 3,335 source rows from
 1,044 domains. The most-named provider reached 2.2 % of all mentions.
@@ -65,6 +66,14 @@ Overview 8, Claude 5, Grok 1, ChatGPT 0 and Gemini 0. On the four English questi
 was named in 14 of 84 answers (P6: 0 of 68). Perplexity named it in 3 of 3 runs on D13, E01, E05,
 E14, E17 and E20, Copilot on E12 and E20.
 
+In Pulse P8 (31 Dec 2026) Grovia Digital was named in 44 of 294 answers and a Grovia page was
+cited as a source in 61. Six of the seven platforms named it: Perplexity 15 of 42, Copilot 11,
+ChatGPT 6, Claude 6, Google AI Overview 5 and Grok 1. Gemini named it in none of 42. ChatGPT listed
+it first in all 3 runs of both E12 and E16, two of the GCC prompts; it had named it in none of its
+answers in VM-3 and P7. On the platforms measured since September it was named in 21 of 114 answers
+(P7: 24 of 114): Perplexity 15, ChatGPT 6. Perplexity fell from 24 to 15 of 42. On the four English
+questions of block A it was named in 7 of 84 answers (P7: 14 of 84).
+
 ## Files
 
 All files are UTF-8, semicolon-separated.
@@ -83,9 +92,9 @@ All files are UTF-8, semicolon-separated.
 
 | File | Content |
 |---|---|
-| `..._P1_measurements.csv` to `..._P7_measurements.csv` | same columns as the baseline plus `pulse`, `block`, `grovia_rank`, `map`, `paid_placement`; from P5 also `sources_status`; from P6 also `location_anchor`; P6 only `map_block`, `map_block_names`; from P7 `sources_count` |
-| `..._P1_sources.csv` to `..._P7_sources.csv` | cited sources per measurement (P2 to P4: Perplexity only; P5: ChatGPT, Gemini and Perplexity; P6 and P7: all seven platforms). From P7 with `source_location` (where the source was shown) instead of `source_type`, as in VM-3 |
-| `..._P7_limitations.csv` | every declared limitation of P7 (from P7 a separate file per pulse; earlier pulses list them in `CHANGELOG.md`) |
+| `..._P1_measurements.csv` to `..._P8_measurements.csv` | same columns as the baseline plus `pulse`, `block`, `grovia_rank`, `map`, `paid_placement`; from P5 also `sources_status`; from P6 also `location_anchor`; P6 only `map_block`, `map_block_names`; from P7 `sources_count` |
+| `..._P1_sources.csv` to `..._P8_sources.csv` | cited sources per measurement (P2 to P4: Perplexity only; P5: ChatGPT, Gemini and Perplexity; P6 to P8: all seven platforms). From P7 with `source_location` (where the source was shown) instead of `source_type`, as in VM-3 |
+| `..._P7_limitations.csv`, `..._P8_limitations.csv` | every declared limitation of P7 and P8 (from P7 a separate file per pulse; earlier pulses list them in `CHANGELOG.md`) |
 
 `data/vm3-2026-12-08/` (full measurement VM-3)
 
@@ -219,6 +228,30 @@ Pulse P7 (294 answers, seven platforms). The last column shows where sources wer
 
 Google AI Overview returns redirect links instead of addresses, so its 437 source rows carry title
 and domain without URL (limitation P7-3). In P7 the GCC prompts (block B, all English) are included
+in the EN rows.
+
+Pulse P8 (294 answers, seven platforms). The last column shows where sources were displayed.
+
+| Platform | Language | Answers | Shown | None shown | Source rows | Where shown |
+|---|---|---|---|---|---|---|
+| ChatGPT | DE | 18 | 16 | 2 | 177 | link in answer text 58 %, source panel 42 % |
+| ChatGPT | EN | 24 | 24 | 0 | 209 | link in answer text 57 %, source panel 43 % |
+| Gemini | DE | 18 | 11 | 7 | 56 | source panel 100 % |
+| Gemini | EN | 24 | 16 | 8 | 73 | source panel 100 % |
+| Perplexity | DE | 18 | 18 | 0 | 203 | link in answer text 63 %, source panel 33 % |
+| Perplexity | EN | 24 | 24 | 0 | 307 | link in answer text 59 %, source panel 37 % |
+| Copilot | DE | 18 | 13 | 5 | 207 | source panel (more) 49 %, inline citation 33 % |
+| Copilot | EN | 24 | 21 | 3 | 352 | source panel (more) 60 %, inline citation 26 % |
+| Claude | DE | 18 | 18 | 0 | 157 | link in answer text 100 % |
+| Claude | EN | 24 | 21 | 3 | 169 | link in answer text 100 % |
+| Grok | DE | 18 | 18 | 0 | 1,091 | source panel 100 % |
+| Grok | EN | 24 | 24 | 0 | 1,387 | source panel 100 % |
+| Google AI Overview | DE | 18 | 18 | 0 | 191 | AI Overview source panel 99 % |
+| Google AI Overview | EN | 24 | 24 | 0 | 200 | AI Overview source panel 100 % |
+
+390 of the 391 Google AI Overview source rows carry title and domain without URL (limitation P8-3).
+All 42 Grok answers come from a paid account; in P7 only 13 of 42 did (limitation P8-2), so the
+number of Grok sources is only partly comparable. The GCC prompts (block B, all English) are included
 in the EN rows.
 
 All limitations are listed in `..._limitations.csv`. Changes between versions are in
